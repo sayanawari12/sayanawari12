@@ -1,78 +1,45 @@
-<h1 align="center">⚡ Sayan Awari</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="Sayan Awari — Software Development / Computer Applications" src="assets/header-light.svg" width="100%">
+</picture>
 
-<p align="center">
-  <strong>Learning • Building • Improving</strong>
-</p>
+I'm a BCA student interested in software development, backend systems, and building practical applications. I like learning by working on projects that solve real problems.
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&size=26&center=true&vCenter=true&width=650&lines=Learning+Full+Stack+Development;C%2B%2B+Programmer;Building+Real+World+Projects;Improving+Every+Day;Future+Software+Developer" />
-</p>
+## Selected work
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sayanawari12&label=Profile%20Views&color=00F7FF&style=flat" />
-</p>
+**[NEXLY](https://nexly-labs.vercel.app)** — Interactive programming learning platform
 
----
+Structured lessons, real code execution, interactive exercises, and guided projects. Built to help students learn programming through practice.
 
-## 👨‍💻 About Me
+`React` · `JavaScript` · `Node.js` · `Express` · `PostgreSQL`
 
-- 💻 Passionate about programming and software development
-- ⚡ Currently focusing on **C++ & Full Stack Development**
-- 🚀 Building projects to turn knowledge into practical skills
-- 🧠 Improving problem-solving and programming logic
-- 🔥 Consistently learning, coding, and experimenting
-- 🎯 Working towards becoming a strong software developer
+<sub>7 learning tracks · 156 interactive exercises</sub>
 
----
+<br />
 
-## 🛠️ Tech Stack
+**Student Management System** — Database-driven web application
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,java,html,css,js,react,nodejs,mysql,git,github,vscode&theme=dark" />
-</p>
+A web application for managing student records and organising academic information.
 
----
+`Python` · `Flask` · `MySQL`
 
-## 🚀 What I'm Currently Learning
+<sub>Private repository</sub>
 
-| Focus | Goal |
-|---|---|
-| ⚡ C++ | Strengthen programming fundamentals |
-| 🧠 DSA | Improve problem-solving & logic |
-| 🏗️ OOP | Master object-oriented programming |
-| 🌐 Full Stack | Build complete web applications |
-| 🗄️ Databases | Learn database design & SQL |
-| 🛠️ Projects | Build practical real-world projects |
+## Technologies
 
----
+<img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,react,nodejs,mysql,postgres,git&amp;theme=light&amp;perline=10" alt="C, C++, Java, Python, JavaScript, React, Node.js, MySQL, PostgreSQL, Git" width="520" />
 
-## 📚 Learning Path
+## Currently exploring
 
-```text
-C++
- └── C++ Programming Fundamentals
-      └── OOP
-           └── DSA
-                └── Problem Solving
+- Backend development and REST APIs
+- Database design and SQL
+- Data structures, problem-solving, and software engineering
 
-Full Stack Development
- ├── Frontend
- ├── Backend
- └── Database
-```
+## Contact
 
----
-
-## 🌱 My Developer Journey
-
-> **Learn → Practice → Build → Fail → Improve → Repeat**
-
-Every project is an opportunity to learn something new.
-
----
-
-## 💭 Developer Mindset
-
-<p align="center">
-  <strong>Eat 🍜 • Code 💻 • Learn 🧠 • Build 🚀 • Repeat 🔁</strong>
+<p>
+  <a href="https://www.linkedin.com/in/sayanawari/"><img src="assets/contact-linkedin.svg" width="130" alt="LinkedIn — Sayan Awari" /></a>
+  <a href="https://www.instagram.com/sayan_08i/"><img src="assets/contact-instagram.svg" width="130" alt="Instagram — @sayan_08i" /></a>
+  <a href="mailto:heyimsayan@gmail.com"><img src="assets/contact-email.svg" width="130" alt="Email — heyimsayan@gmail.com" /></a>
 </p>
